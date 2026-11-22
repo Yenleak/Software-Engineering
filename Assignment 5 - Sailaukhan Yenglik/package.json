@@ -1,0 +1,10 @@
+{
+  "name": "expense-splitter",
+  "version": "1.0.0",
+  "description": "Split shared expenses between friends and show who pays whom",
+  "type": "module",
+  "scripts": {
+    "start": "node src/cli.js data/trip.json",
+    "test": "node --test"
+  }
+}

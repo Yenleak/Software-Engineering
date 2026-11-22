@@ -1,0 +1,9 @@
+{
+  "participants": ["Aigerim", "Dana", "Nurlan", "Timur"],
+  "expenses": [
+    { "payer": "Aigerim", "amount": 120.5, "description": "Hotel" },
+    { "payer": "Dana", "amount": 45.2, "description": "Taxi" },
+    { "payer": "Nurlan", "amount": 80, "description": "Dinner" },
+    { "payer": "Aigerim", "amount": 15.3, "description": "Snacks" }
+  ]
+}
